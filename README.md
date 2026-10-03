@@ -1,5 +1,5 @@
 # Hello there 👋
-I am a PhD candidate in Materials Modelling with a focus on strongly-correlated materials and magnetism. I absolutely love Physics, mathematics, and anything to do with computers! I am a currently a developer of [CONQUEST](https://github.com/OrderN/CONQUEST-release).
+I am a PhD candidate in Materials Modelling with a focus on strongly-correlated materials and magnetism. I am a currently a developer of the large-scale DFT software [CONQUEST](https://github.com/OrderN/CONQUEST-release). Previously, I have worked on excited state calculations on photovoltaic materials. I absolutely love Physics, mathematics, and anything to do with computers! 
 
 My favourite areas of physics are
 - Atomistic modelling, molecular dynamics and density functional theory.
